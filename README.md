@@ -1,48 +1,63 @@
-# BHAVIN TOOL PRO
+# 🚀 BHAVIN TOOL PRO
 
-**An all-in-one Windows utility toolkit for Windows 10 and Windows 11.**
+### Your All-in-One Windows Utility Toolkit
 
-BHAVIN TOOL PRO helps users install applications, configure Windows features, manage updates and perform useful system maintenance tasks.
+**BHAVIN TOOL PRO** is a Windows utility application designed to simplify application installation, Windows configuration, system maintenance and update management.
 
-## Features
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-blue)
+![Version](https://img.shields.io/badge/Version-1.1-green)
+![Technology](https://img.shields.io/badge/Technology-PowerShell-5391FE)
+
+## ✨ Features
 
 - Application installation and management
-- Windows configuration options
-- System maintenance and repair tools
+- Windows configuration tools
+- System maintenance and repair options
 - Windows Update management
-- Easy-to-use graphical interface
-- PowerShell-based functionality
+- User-friendly graphical interface
+- PowerShell-based Windows utilities
 
-## System Requirements
+## 💻 System Requirements
 
 - Windows 10 or Windows 11
 - PowerShell
 - Internet connection for online installations
 - Administrator permissions for certain operations
 
-## How to Run
+## 📥 Installation
 
-1. Download the latest release ZIP file.
-2. Extract the ZIP file.
-3. Open the extracted folder.
-4. Double-click `START-BHAVIN-TOOL-PRO.bat`.
-5. Follow the instructions in the application.
+1. Visit the [Releases](https://github.com/bhavinrichmins/BHAVIN-TOOL-PRO/releases) page.
+2. Download the latest Windows ZIP package.
+3. Extract the ZIP file.
+4. Open the extracted folder.
+5. Double-click `START-BHAVIN-TOOL-PRO.bat`.
+6. Follow the on-screen instructions.
 
-Some operations may require administrator permissions.
+Some operations require administrator permissions.
 
-## Project Information
+## 🛠️ Technology
 
-- Project: BHAVIN TOOL PRO
-- Version: 1.1
-- Platform: Windows 10 / Windows 11
-- Technology: PowerShell and WPF
+- PowerShell
+- Windows Presentation Foundation (WPF)
+- Windows Package Manager (winget)
 
-## Disclaimer
+## ⚠️ Disclaimer
 
-Use this software at your own risk. Review system changes before applying them. Create a backup or restore point before performing advanced system modifications.
+This software modifies Windows settings and may install or uninstall applications. Review operations before proceeding.
 
-## Support
+Use this application at your own risk. Create a restore point and back up important data before performing advanced system modifications.
 
-Please report bugs and suggestions through the GitHub Issues section.
+## 🐛 Bug Reports and Suggestions
 
-Thank you for using BHAVIN TOOL PRO!
+Please report bugs or suggest improvements through the [GitHub Issues](https://github.com/bhavinrichmins/BHAVIN-TOOL-PRO/issues) page.
+
+## 👨‍💻 Project
+
+**Project Name:** BHAVIN TOOL PRO  
+**Version:** 1.1  
+**Developer:** Bhavin Patel  
+**Platform:** Windows 10 / Windows 11
+
+---
+
+Thank you for using **BHAVIN TOOL PRO**! ⭐
