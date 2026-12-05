@@ -1,4 +1,4 @@
-BHAVIN TOOL PRO v1.1
+BHAVIN TOOL PRO v3.0
 ====================
 
 REQUIREMENTS
@@ -34,3 +34,5 @@ The script was reviewed and corrected for install command construction, package 
 Node.js MSI exit-code handling, winget discovery, and the feature-toggle Boolean argument.
 A live Windows installation test was not possible in this environment; test a small, noncritical
 selection (for example 7-Zip) on the target PC before using bulk installs.
+
+
