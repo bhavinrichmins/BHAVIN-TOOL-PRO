@@ -11,11 +11,13 @@ System maintenance and repair options
 Windows Update management
 User-friendly graphical interface
 PowerShell-based Windows utilities
+
 💻 System Requirements
 Windows 10 or Windows 11
 PowerShell
 Internet connection for online installations
 Administrator permissions for certain operations
+
 📥 Installation
 Visit the Releases page.
 Download the latest Windows ZIP package.
@@ -39,10 +41,8 @@ Please report bugs or suggest improvements through the GitHub Issues page.
 
 👨‍💻 Project
 Project Name: BHAVIN TOOL PRO
-Version: 1.1
+Version: 3.0
 Developer: Bhavin Patel
 Platform: Windows 10 / Windows 11
 
 Thank you for using BHAVIN TOOL PRO! ⭐
-
-BHAVIN-TOOL-PRO/ ├── README.md ├── START-BHAVIN-TOOL-PRO.bat └── BHAVIN-TOOL-PRO.ps1
