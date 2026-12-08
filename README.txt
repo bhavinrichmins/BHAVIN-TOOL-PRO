@@ -1,5 +1,5 @@
 ================================================================================
-                         BHAVIN TOOL PRO v3.0
+                         BHAVIN TOOL PRO v3.0.2
                  YOUR ALL-IN-ONE WINDOWS UTILITY TOOLKIT
 ================================================================================
 
@@ -185,7 +185,7 @@ The developer recommends keeping Windows security updates enabled.
 6. TECHNICAL INFORMATION
 --------------------------------------------------------------------------------
 Application Name : BHAVIN TOOL PRO
-Version          : 3.0
+Version          : 3.0.2
 Platform         : Windows 10 / Windows 11
 Interface        : Windows Presentation Foundation (WPF)
 Backend          : Windows PowerShell 5.1
@@ -284,7 +284,7 @@ Always maintain a backup before performing advanced system operations.
 --------------------------------------------------------------------------------
 
 Project Name : BHAVIN TOOL PRO
-Version      : 3.0
+Version      : 3.0.2
 Developer    : Bhavin Patel
 Platform     : Windows 10 / Windows 11
 Technology   : PowerShell + WPF + winget
